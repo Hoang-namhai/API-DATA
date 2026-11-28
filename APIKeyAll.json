@@ -92,5 +92,13 @@
     "Name": "Tấn Phát 3",
     "end_date": "28-11-2027",
     "vip": true
+  },
+  {
+    "Key": "VIP-KING-DHCD",
+    "Name": "AD",
+    "HWID": "",
+    "Active": true,
+    "end_date": "28-11-2027",
+    "vip": true
   }
 ]
