@@ -94,11 +94,12 @@
     "vip": true
   },
   {
+    "Active": true,
+    "HWID": "61384bf4bffe9a9f333ee1b76a00cc53",
     "Key": "VIP-KING-DHCD",
     "Name": "AD",
-    "HWID": "",
-    "Active": true,
     "end_date": "28-11-2027",
+    "package": "com.xpgh.vnxxzy",
     "vip": true
   }
 ]
