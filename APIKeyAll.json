@@ -6,15 +6,6 @@
   },
   {
     "Active": true,
-    "HWID": "041634795c77960c",
-    "Key": "VIP-KING-9ZG5",
-    "Name": "VN",
-    "end_date": "17-12-2026",
-    "package": "com.mastobaev.snooker",
-    "vip": true
-  },
-  {
-    "Active": true,
     "HWID": "0cd5e14595ed017b",
     "Key": "VIP-KING-1L5U",
     "Name": "D Tâm",
@@ -101,5 +92,13 @@
     "end_date": "28-11-2027",
     "package": "com.xpgh.vnxxzy",
     "vip": true
+  },
+  {
+    "Key": "VIP-KING-XBMF",
+    "Name": "Lê Công Bình",
+    "HWID": "",
+    "Active": true,
+    "end_date": "28-01-2027",
+    "vip": false
   }
 ]
