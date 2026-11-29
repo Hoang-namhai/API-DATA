@@ -103,11 +103,12 @@
     "vip": false
   },
   {
+    "Active": true,
+    "HWID": "4cd0c5f98971c5c17a92795b1f7df0a2",
     "Key": "VIP-KING-DHCDTQ",
     "Name": "AD",
-    "HWID": "",
-    "Active": true,
     "end_date": "29-11-2027",
+    "package": "com.dodjoy.kldx.ss",
     "vip": true
   }
 ]
