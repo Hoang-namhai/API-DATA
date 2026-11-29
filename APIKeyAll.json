@@ -101,5 +101,13 @@
     "Name": "Lê Công Bình",
     "end_date": "28-01-2027",
     "vip": false
+  },
+  {
+    "Key": "VIP-KING-DHCDTQ",
+    "Name": "AD",
+    "HWID": "",
+    "Active": true,
+    "end_date": "29-11-2027",
+    "vip": true
   }
 ]
