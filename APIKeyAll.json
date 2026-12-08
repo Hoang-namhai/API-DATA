@@ -104,11 +104,12 @@
     "vip": true
   },
   {
+    "Active": true,
+    "HWID": "041634795c77960c",
     "Key": "VIP-KING-SNOOKER",
     "Name": "AD",
-    "HWID": "",
-    "Active": true,
     "end_date": "08-12-2027",
+    "package": "com.mastobaev.snooker",
     "vip": true
   }
 ]
