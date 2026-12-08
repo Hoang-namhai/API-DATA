@@ -102,5 +102,13 @@
     "end_date": "29-11-2027",
     "package": "com.dodjoy.kldx.ss",
     "vip": true
+  },
+  {
+    "Key": "VIP-KING-SNOOKER",
+    "Name": "AD",
+    "HWID": "",
+    "Active": true,
+    "end_date": "08-12-2027",
+    "vip": true
   }
 ]
