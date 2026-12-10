@@ -111,5 +111,13 @@
     "end_date": "08-12-2027",
     "package": "com.mastobaev.snooker",
     "vip": true
+  },
+  {
+    "Key": "VIP-KING-UNPX",
+    "Name": "Anh Hai Ty",
+    "HWID": "",
+    "Active": true,
+    "end_date": "09-01-2027",
+    "vip": false
   }
 ]
