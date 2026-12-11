@@ -105,11 +105,11 @@
   },
   {
     "Active": true,
-    "HWID": "0cfc6d3841013a61eb270234d2c565a4",
+    "HWID": "",
     "Key": "VIP-KING-UNPX",
     "Name": "Anh Hai Ty",
     "end_date": "09-01-2027",
-    "package": "com.dodjoy.kldx.ss",
+    "package": "",
     "vip": false
   },
   {
