@@ -120,5 +120,13 @@
     "end_date": "11-12-2027",
     "package": "com.dodjoy.kldx.ss",
     "vip": true
+  },
+  {
+    "Key": "VIP-KING-WESLAND",
+    "Name": "AD",
+    "HWID": "",
+    "Active": true,
+    "end_date": "12-12-2027",
+    "vip": true
   }
 ]
