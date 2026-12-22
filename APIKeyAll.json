@@ -131,19 +131,20 @@
     "vip": true
   },
   {
+    "Active": true,
+    "HWID": "",
     "Key": "VIP-KING-5FP1",
     "Name": "ADMIN",
-    "HWID": "",
-    "Active": true,
     "end_date": "13-12-2027",
     "vip": true
   },
   {
+    "Active": true,
+    "HWID": "61384bf4bffe9a9f333ee1b76a00cc53",
     "Key": "VIP-KING-260B",
     "Name": "AD TEST",
-    "HWID": "",
-    "Active": true,
     "end_date": "23-12-2027",
+    "package": "perfectplan.warring.kingdom.btd.epic.tower.defense",
     "vip": true
   }
 ]
